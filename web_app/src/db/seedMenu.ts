@@ -5,29 +5,7 @@ export interface SeedCategory {
   items: Array<[name: string, priceRupees: number]>;
 }
 
-export const RESTAURANT_MENU_SEED: SeedCategory[] = [
-  {
-    name: 'Starters',
-    items: [
-      ['Sample Starter A', 99],
-      ['Sample Starter B', 129],
-    ],
-  },
-  {
-    name: 'Mains',
-    items: [
-      ['Sample Main A', 149],
-      ['Sample Main B', 179],
-    ],
-  },
-  {
-    name: 'Beverages',
-    items: [
-      ['Sample Drink A', 49],
-      ['Sample Drink B', 69],
-    ],
-  },
-];
+export const RESTAURANT_MENU_SEED: SeedCategory[] = [];
 
 export function applyRestaurantMenuSeed(db: Database): void {
   const now = new Date().toISOString();
